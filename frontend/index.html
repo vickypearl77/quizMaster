@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Start Screen -->
+        <section id="start-screen">
+            <h1>QuizMaster</h1>
+            <p>Test your general knowledge!</p>
+
+            <form id="start-form">
+                <label for="player-name">Enter your name:</label>
+                <input type="text" id="player-name" maxlength="30" placeholder="Your name" autocomplete="name" required>
+
+                <button type="submit">Start Quiz</button>
+            </form>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" hidden>
+            <p id="progress" aria-live="polite">Question 1 of 10</p>
+
+            <h2 id="question">Question goes here</h2>
+
+            <div id="options" role="group" aria-label="Answer options"></div>
+
+            <button id="next-button" disabled>Next</button>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" hidden>
+            <h2>Quiz Completed!</h2>
+            <p id="score"></p>
+
+            <h3>Your Answers</h3>
+            <div id="results"></div>
+
+            <button id="restart-button">Play Again</button>
+        </section>
+
+        <!-- Leaderboard -->
+        <section id="leaderboard-screen" hidden>
+            <h2>Leaderboard</h2>
+            <ol id="leaderboard-list"></ol>
+        </section>
+
+        <!-- Messages -->
+        <p id="message" role="status" aria-live="polite"></p>
+
+    </main>
+
+    <script src="/QuizMaster/frontend/script.js"></script>
+</body>
+
+</html>
